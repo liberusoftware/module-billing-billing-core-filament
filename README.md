@@ -1,5 +1,7 @@
 # Billing Core · Laravel · Filament
 
+> **Superseded by [module-module-billing-core-filament](https://github.com/liberusoftware/module-module-billing-core-filament).** This repository declares `liberusoftware/billing-billing-core-filament`, which is not on Packagist. Liberu Billing maintains this package in its `modules/module-billing-core-filament` folder and publishes it to [module-module-billing-core-filament](https://github.com/liberusoftware/module-module-billing-core-filament), which Packagist reads for `liberusoftware/module-billing-core-filament` (0.1.5 as of 27 December 2026). Make changes in Liberu Billing, not here.
+
 Independent presentation module skeleton for **Billing Core**. Intended boundary: php/composer laravel host with filament panels.
 
 **Status: skeleton.** This repository supplies package/build structure and an explicit extension entry. It is not a completed feature, production API integration or registry publication. Existing implementations and package identities remain authoritative.
